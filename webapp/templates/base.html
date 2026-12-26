@@ -1,0 +1,45 @@
+{% macro icon(name) -%}
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+{% if name=='pulse' %}<path d="M2 12h5l3-9 4 18 3-9h5"/>
+{% elif name=='person' %}<circle cx="12" cy="7" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/>
+{% elif name=='drop' %}<path d="M12 2c-1 4-7 8-7 13a7 7 0 0 0 14 0c0-5-6-9-7-13Z"/><path d="M9 15q0 2 2 3"/>
+{% elif name=='clipboard' %}<rect x="9" y="2" width="6" height="4" rx="1"/><path d="M9 4H5v17h14V4h-4M9 11h6M9 15h4"/>
+{% elif name=='shield' %}<path d="M12 2 3.5 5v6c0 5 4.5 9 8.5 11 4-2 8.5-6 8.5-11V5Z M8 12l3 3 5-6"/>
+{% elif name=='book' %}<path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/>
+{% elif name=='arrow' %}<path d="M4 12h16m-7-7 7 7-7 7"/>
+{% elif name=='reset' %}<path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/>
+{% elif name=='print' %}<path d="M6 8V3h12v5M6 17H2V8h20v9h-4M6 14h12v7H6zM18 11h1"/>
+{% elif name=='flask' %}<path d="M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8"/>
+{% elif name=='info' %}<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>
+{% elif name=='check' %}<path d="m4 12 5 5L20 6"/>
+{% endif %}
+</svg>
+{%- endmacro %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}CKD prediction{% endblock %} · ML-CKDP</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+<link rel="icon" href="{{ url_for('static',filename='mark.svg') }}">
+<script defer src="{{ url_for('static',filename='app.js') }}"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/static/mark.svg" alt="" width="36" height="36">ML-CKDP</a>
+<span class="tag">Research prototype</span>
+<button class="link" type="button" id="details">{{ icon('book') }} Model details</button>
+</div></header>
+<main class="wrap">{% block main %}{% endblock %}</main>
+<footer class="wrap">ML-CKDP &nbsp; / &nbsp; AIC354 · COMSATS University, Lahore Campus</footer>
+<dialog id="about" aria-labelledby="about-title">
+<h2 id="about-title">About the model</h2>
+<p>This educational reproduction of Halder et al. (2024) uses a 100-tree Random Forest trained on 400 UCI CKD records.</p>
+<p>The 22 D1 features were originally selected using the full cohort. The model uses fitted training encodings and MinMax scaling. Each tree contributes to the final class.</p>
+<p>Number limits show the observed dataset range only. Hemoglobin uses the source’s gram notation. Use synthetic cases only.</p>
+<p>Research use only. This prototype has no clinical validation and provides no diagnosis or medical advice.</p>
+<form method="dialog"><button class="primary">Close</button></form>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "study": "strat02",
+  "plan": "78e887c62dba929db2605e52362ec39e97a923c7708c2fadd4ece7c70663aefc",
+  "code": {
+    "run_experiments.py": "7343d2ae53f0be63399bec58e772adee02850e9cd7dfc1ca6ec10a8f5d27ce6f",
+    "run_phase5.py": "8d7e198fb89eb0c46e874efb1ecfcf593b16de5a326c526b05ecea3f821e8f85",
+    "run_stratified.py": "cd0a0494e49fc83fb19a3f852edbfdfe3eb91fbea5ff1bf2d32f6574b6524219",
+    "data.py": "b9df0774108a5ae91177fbd1bdd474fd3fde98ec4b7eb873ec28710e78c299a2",
+    "evaluation.py": "88ad2428e2a8d38f220f28e0ab0f347b38cf0fc2367ae5f451288769d16b6f95",
+    "evidence.py": "55d4f22483ab3622202603fe60ef09667954e7c7c59f8355037f193236ac54e4",
+    "experiments.py": "4edb108e3f6982b81671e5082e77478c7b7ab70ad6a70918af19948a7504dd54",
+    "feature_selection.py": "d456bb0d0b472c50dcb44ed8554c1710064f7a31ecf1205365f5d6ec8d6c1389",
+    "models.py": "af4cd052fbcb4b5dfd5539feb87192d68fc41bd23c99ebaaac76d83fbe5000aa",
+    "preprocessing.py": "fbdd7caf329c6e00bcc00e80053183f7506149d7f81c776ced290eb36c4ad801",
+    "verification.py": "bc4786f38070a0dee01259c81d4cc05fb12f894747561cf571178d3267081077",
+    "__init__.py": "1905d465c7a9d5b945507977b04acd010f16f6aaf6da6123d66146dc7c6e4f8e"
+  },
+  "environment": {
+    "python": "3.11.18",
+    "os": "Windows-10-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "logical_cpus": 8,
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "LOKY_MAX_CPU_COUNT": "1"
+    },
+    "packages": {
+      "numpy": "1.24.4",
+      "pandas": "1.5.3",
+      "scipy": "1.10.1",
+      "scikit-learn": "1.2.2",
+      "xgboost": "2.0.3",
+      "mlxtend": "0.22.0",
+      "joblib": "1.5.3",
+      "matplotlib": "3.7.5",
+      "seaborn": "0.12.2"
+    }
+  },
+  "inputs": {
+    "raw": "147be021a0a1498db9328ed43d485b0755e80501e7541a37ad9dd889da953cbc",
+    "verification": "f873859f5683acf9c428f4632f4ea17f1c55ec19b3d36bdfeb17c786b67dcece",
+    "Dataset_1.csv": "b489c77b9ab2ffe563dcebc615d9c20a7ce65460a71d5f0fc479b103f73b2dd5",
+    "Dataset_2.csv": "7404cdef4d519dadb362ec1c702a73b609f2dadb5cdc266e943b2c7fc3e1157b",
+    "Dataset_3.csv": "364b79bef27fa408f0be07390db9d299cefa0e07c7d01585fabe950c57a9cc4a",
+    "Dataset_4.csv": "cd88be567f6ff0bd045532d5885f06646687cc333b26d73ac241f0a0c328e9ed",
+    "Dataset_5.csv": "5ab772a73851d24c5d0863ab1e7c43bc7493d8dc55014fecacb96889e9e16e58",
+    "Dataset_6.csv": "5ea056d6539d04337ee232fd6a677ecb8d73c0ab442e8de98c72acb10f303d31",
+    "Dataset_7.csv": "fd84a09c3cd43bd334014736a19fab0c930b13e370a4c6c8ee6d6ac1bc29494f"
+  },
+  "hashes": {
+    "splits.json": "3581f258d9474a3fbf7dd220e9d1ede6d3bac1e4ea7d6a9a3e5b1ec965f939ab",
+    "parameters.json": "6af663b7e8d28db13eac46936916aa10490b1ac62f3ea1f780f7678b3e251823"
+  },
+  "design": "e4135347bfc012ba254856bc1abf34f544703e377657911a2ad82faa1a3bc69a",
+  "configurations": 196,
+  "fits": 3675,
+  "warnings": 0,
+  "failures": 0,
+  "partial": 0,
+  "outputs": {
+    "stratified.csv": "1975f292699a6185c9f49403b054054b3b34651544f3d8ce7bb42b148ecd8e5e",
+    "stratified_folds.csv": "4d3a5cd6143b3f7854cb8f0f6a44e6a8ff2128996d2c40b1e1532605c9395889"
+  }
+}

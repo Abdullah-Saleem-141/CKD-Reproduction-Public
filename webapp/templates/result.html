@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Prediction report{% endblock %}
+{% block main %}
+<div class="intro"><div><h1>Prediction report</h1><p>Chronic kidney disease classification · Educational use only</p></div>
+<div class="buttons"><a class="outline" href="/">New prediction</a><button class="primary" id="print">{{ icon('print') }} Print report</button></div></div>
+<section class="outcome">
+<div><span>Predicted class</span><strong id="classification">{{ 'CKD' if label else 'Non-CKD' }}</strong></div>
+<div><span>Model</span><strong>Random Forest</strong></div>
+<div><span>Prediction time</span><strong>{{ '%.3f'|format(elapsed) }} ms</strong></div>
+</section>
+<div class="notice">{{ icon('info') }} This is a research demonstration without clinical validation. The result is not a diagnosis or medical advice.</div>
+<div class="sections report">
+{% if values.name or values.sex or values.bg %}
+<section><h2><i>{{ icon('person') }}</i>Patient information</h2><dl class="grid">
+{% for k,(label,_) in info.items() %}{% if values[k] %}<div><dt>{{ label }}</dt><dd>{{ values[k] }}</dd></div>{% endif %}{% endfor %}
+</dl></section>
+{% endif %}
+{% for title, image, fields in groups %}
+<section><h2><i>{{ icon(image) }}</i>{{ title }}</h2><dl class="grid">
+{% for f in fields %}<div><dt>{{ f.label }}</dt><dd data-field="{{ f.name }}">{{ display(values[f.name]) }}{% if f.unit %} {{ f.unit }}{% endif %}</dd></div>{% endfor %}
+</dl></section>
+{% endfor %}</div>
+{% endblock %}

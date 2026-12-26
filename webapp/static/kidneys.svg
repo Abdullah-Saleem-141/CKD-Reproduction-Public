@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 160" fill="none">
+<defs>
+  <linearGradient id="t" x2=".9" y2="1"><stop stop-color="#8cf7db" stop-opacity=".6"/><stop offset="1" stop-color="#15ad9a" stop-opacity=".12"/></linearGradient>
+  <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#b8fff2" opacity=".35"/></pattern>
+  <g id="organ" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M80 0v62c0 11-16 11-32 1m32 12c-10 6-23 2-31 14m7-21-14-14m15 15-23 3m27 9-21 4m23-8-16 19" stroke="#7fe7d4" stroke-width="3"/>
+   <path d="M85 0v66c0 13-8 14-17 14-11 0-11 11-3 18 13 12 8 32 14 62" stroke="#c2f9e3" stroke-width="2"/>
+   <path d="M65 58C82 18 29 9 15 48 1 86 15 129 43 128c17-1 23-19 13-32-4-5-9-9-9-18 0-10 11-7 18-20Z" fill="url(#t)" stroke="#a4ffea" stroke-width="1.8"/>
+   <path d="M60 56C74 24 34 14 20 50 7 86 19 125 43 122c12-1 17-13 8-24-10-10-15-27-3-32 7-3 10-7 12-10Z" stroke="#92f7d8"/>
+   <g stroke="#a7ffe7" stroke-width="1.1" fill="#08746f" fill-opacity=".48">
+    <path d="M56 58q-7 2-9-6l-3-17q14-4 15 10Z"/>
+    <path d="M45 60q-2 6-8 2L22 52q4-12 17-16Z"/>
+    <path d="M39 67q3 6-2 7l-19 1q-1-10 3-19Z"/>
+    <path d="M38 78q5 4 1 8L23 96q-5-9-5-17Z"/>
+    <path d="M41 90q6 0 3 8l-7 18q-7-3-12-16Z"/>
+    <path d="M47 100q12 12-5 17Z"/>
+   </g>
+   <path d="M40 30Q15 39 15 76m39 23q14 21-10 26" stroke="#d2fff1" opacity=".85"/>
+  </g>
+</defs>
+<path fill="url(#dots)" d="M0 0h170v160H0z"/>
+<circle cx="85" cy="75" r="78" stroke="#79ead2" opacity=".25"/>
+<circle cx="85" cy="75" r="67" stroke="#79ead2" stroke-dasharray="2 5" opacity=".45"/>
+<use href="#organ"/><use href="#organ" transform="translate(170 7) scale(-1 1)"/>
+</svg>

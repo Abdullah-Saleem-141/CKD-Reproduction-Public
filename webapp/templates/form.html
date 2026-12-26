@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="intro">
+<div><h1>CKD prediction</h1><p>Explore chronic kidney disease classification with a synthetic case.</p></div>
+<div class="examples"><span>{{ icon('flask') }} Load example</span>
+{% for key, sample in examples.items() %}
+<button type="button" class="outline" data-sample='{{ sample|tojson }}'>Case {{ key }}</button>
+{% endfor %}</div></div>
+{% if errors %}<div class="alert" role="alert" tabindex="-1" id="alert">Please check the highlighted fields. <a href="#{{ errors|first }}">Go to first error</a></div>{% endif %}
+<form method="post" action="/predict" autocomplete="off" class="layout" id="assessment">
+<div class="sections">
+<section><h2><i>{{ icon('person') }}</i> Patient information <small>Optional</small></h2>
+<div class="grid">
+{% for key, (label,options) in info.items() %}
+<label>{{ label }}
+{% if options %}<select id="{{ key }}" name="{{ key }}"><option value="">Select</option>
+{% for item in options %}<option value="{{ item }}"{% if values.get(key)==item %} selected{% endif %}>{{ item }}</option>{% endfor %}</select>
+{% else %}<input id="{{ key }}" name="{{ key }}" placeholder="Synthetic name" maxlength="60" value="{{ values.get(key,'') }}">{% endif %}
+{% if key in errors %}<em>{{ errors[key] }}</em>{% endif %}</label>
+{% endfor %}
+</div></section>
+{% for title, image, fields in groups %}
+<section><h2><i>{{ icon(image) }}</i>{{ title }}</h2>
+<div class="grid">
+{% for field in fields %}
+{% set k=field.name %}
+<label>{{ field.label }}
+{% if field.choices %}
+<select name="{{ k }}" id="{{ k }}" required {% if k in errors %}aria-invalid="true"{% endif %}>
+<option value="">Select</option>
+{% for v in field.choices %}<option value="{{ v }}" {% if values.get(k)==v %}selected{% endif %}>{{ display(v) }}</option>{% endfor %}
+</select>
+{% else %}
+{% set low='%g'|format(state.minimum[k]) %}{% set high='%g'|format(state.maximum[k]) %}
+<span class="entry"><input type="number" name="{{ k }}" id="{{ k }}" required step="any" min="{{ low }}" max="{{ high }}" placeholder="{{ low }}–{{ high }}" value="{{ values.get(k,'') }}" {% if k in errors %}aria-invalid="true"{% endif %}>
+<span>{{ field.unit }}</span></span>
+{% endif %}
+{% if k in errors %}<em>{{ errors[k] }}</em>{% endif %}</label>
+{% endfor %}</div></section>
+{% endfor %}
+</div>
+<aside>
+<div class="panel">
+<div class="hero"><span class="status"><b></b> Model ready</span>
+<strong>Random Forest</strong><span>22 features · D1 schema</span></div>
+<div class="actions">
+<div class="progress"><strong>Clinical inputs</strong><output id="count" aria-live="polite">0 / 22</output></div>
+<progress max="22" value="0" aria-label="Completed clinical inputs"></progress>
+<p>Complete all 22 required fields or load a synthetic example.</p>
+<button class="primary" type="submit">Generate prediction {{ icon('arrow') }}</button>
+<button class="reset" type="reset">{{ icon('reset') }} Reset form</button>
+</div></div>
+<div class="note">{{ icon('shield') }}<div><strong>Educational use only</strong>
+<p>Use synthetic data only. Entries stay local and are not saved by the app. This is not a diagnosis or medical advice.</p></div></div>
+</aside>
+</form>
+{% endblock %}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "screen-D2-10-GB",
+    "state": "historical",
+    "fits": 10,
+    "reproduced": "3/400",
+    "original_status": "mismatch",
+    "current_status": "approximate",
+    "seconds": 3.5456193999852985,
+    "warnings": 0,
+    "labels_and_scores_identical": true
+  },
+  {
+    "id": "screen-D2-10-GB",
+    "state": "fresh",
+    "fits": 10,
+    "reproduced": "1/100",
+    "original_status": "mismatch",
+    "current_status": "approximate",
+    "seconds": 3.4828738999785855,
+    "warnings": 0,
+    "labels_and_scores_identical": true
+  },
+  {
+    "id": "screen-D4-10-DT",
+    "state": "historical",
+    "fits": 10,
+    "reproduced": "11/400",
+    "original_status": "approximate",
+    "current_status": "mismatch",
+    "seconds": 0.11845509998966008,
+    "warnings": 0,
+    "labels_and_scores_identical": true
+  },
+  {
+    "id": "screen-D4-10-DT",
+    "state": "fresh",
+    "fits": 10,
+    "reproduced": "9/400",
+    "original_status": "approximate",
+    "current_status": "mismatch",
+    "seconds": 0.12557670002570376,
+    "warnings": 0,
+    "labels_and_scores_identical": true
+  },
+  {
+    "id": "cv-D1-10-DT",
+    "state": "historical",
+    "fits": 10,
+    "reproduced": "4797197/4914000",
+    "original_status": "rounded",
+    "current_status": "mismatch",
+    "seconds": 0.2017387000087183,
+    "warnings": 0,
+    "labels_and_scores_identical": true
+  },
+  {
+    "id": "cv-D1-10-DT",
+    "state": "fresh",
+    "fits": 10,
+    "reproduced": "9510973/9828000",
+    "original_status": "rounded",
+    "current_status": "mismatch",
+    "seconds": 0.16409930001827888,
+    "warnings": 0,
+    "labels_and_scores_identical": true
+  },
+  {
+    "id": "cv-D7-20-DT",
+    "state": "historical",
+    "fits": 20,
+    "reproduced": "13597933/14414400",
+    "original_status": "approximate",
+    "current_status": "mismatch",
+    "seconds": 0.3448729999945499,
+    "warnings": 0,
+    "labels_and_scores_identical": true
+  },
+  {
+    "id": "cv-D7-20-DT",
+    "state": "fresh",
+    "fits": 20,
+    "reproduced": "13479923/14414400",
+    "original_status": "approximate",
+    "current_status": "mismatch",
+    "seconds": 0.3367471999954432,
+    "warnings": 0,
+    "labels_and_scores_identical": true
+  }
+]

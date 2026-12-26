@@ -1,0 +1,30 @@
+{
+  "study": "study01",
+  "plan": "554599848298302ad0900d8939b94aac7f516eb24a03d2883b565783925d0e86",
+  "E11": {
+    "ordered_pairs": 294,
+    "undefined_cells": 588,
+    "df": 0
+  },
+  "private_folds_sha256": "1c90d5b4eacc75825338ba5672b9098cefcf847fcd1c66405a7c73cf2ab1252b",
+  "outputs": {
+    "aggregates.csv": "c79fac2f086ee83d4f9e7eea5aeac5d42edc7ca703fc0550d2aff119281b9f23",
+    "bounds.csv": "061c9f88bffc8867c964af405766924d2256465f4c15535dc64cfad0100857db",
+    "by_model.csv": "c6b43359f024f5a04609616537fa2bcfa890154d93b1247c4390b79fbfc37b41",
+    "comparisons.csv": "9dd166a7d15718c4c51e5e5110d24da060515cfe8deaf3de62819535e559c063",
+    "confusion.png": "b8c3f811b11879c544a76d26ec143794cbd9b240daaca9addb5808665e7b2b27",
+    "consistency.csv": "c1be6dd25e5bf08aa91df3a1f75f32e4509c65f5297c80048eecf4a5bf2d9e71",
+    "corrected_effect.csv": "7cbc29545f7ee0d53477d22f5f7811b8f52be215190cc319e4ea2efe5bb6df22",
+    "figure2.png": "addeb2af26ba3e2c59d566ab96430caef80c64e6c998c28b29fe6915d27cefc6",
+    "figure2_delta.png": "d479a201b53c925e64b843115672a760cf9f65432d3564c8585000724601a49a",
+    "figure3.png": "ae28600bf5483fa6bb5e672cd988ceeaef9c53283d342baac00b9fbb2f319938",
+    "figure3_delta.png": "951ec1aaca6a2eff274ecd6b0e47565d75ca2647ce041611e085cba051ca5e91",
+    "paired.csv": "09434d0283c52c8d35b4088719d67dd6906355e89c6fbddf70552089e0daf5b1",
+    "precision_effect.csv": "4ed1167bbbe96cd537975e97b137afca64c68600447b475f5d765b1c7db0c23a",
+    "rankings.csv": "b5bd89c85956de436b1652a0d9baa677c08e54c2a332f98a3286425a55c0e9d9",
+    "repeats.csv": "cb8850ea79f76d6cb42692425bd29ba5528fa397243b0e90c5ab5065bc3e5d0c",
+    "roc.png": "cf3d72e369f08ff535c26a305863240f10e26ba3e4276f4137f9ee115cdaea2c",
+    "tables.md": "14e84ee394876603aa09be7960ccc42b3be7ca130c7d97a07e678f08825949d6",
+    "timing.png": "f76cf7941d7be1cd303a021866392ee70f8eab310dedca5b853c7ebd9002084f"
+  }
+}

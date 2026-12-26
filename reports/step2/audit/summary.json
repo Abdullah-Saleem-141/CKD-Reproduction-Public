@@ -1,0 +1,64 @@
+{
+  "primary": {
+    "approximate": 129,
+    "exact": 89,
+    "mismatch": 85,
+    "rounded": 54
+  },
+  "by_table": {
+    "T3": {
+      "approximate": 38,
+      "exact": 16,
+      "mismatch": 9
+    },
+    "T5": {
+      "exact": 28,
+      "approximate": 32,
+      "rounded": 52,
+      "mismatch": 35
+    },
+    "T9": {
+      "exact": 45,
+      "approximate": 59,
+      "mismatch": 41,
+      "rounded": 2
+    }
+  },
+  "all_fields": {
+    "approximate": 241,
+    "exact": 707,
+    "mismatch": 1275,
+    "rounded": 192
+  },
+  "gaps": {
+    "D": 2,
+    "H": 41,
+    "C": 42
+  },
+  "new": [
+    "screen-D4-10-DT",
+    "cv-D1-10-DT",
+    "cv-D7-20-DT"
+  ],
+  "no_longer_large": [
+    "screen-D2-10-GB"
+  ],
+  "stratified": {
+    "T5": {
+      "exact": 33,
+      "approximate": 32,
+      "rounded": 45,
+      "mismatch": 37
+    },
+    "F2": {
+      "approximate": 37,
+      "rounded": 38,
+      "mismatch": 67,
+      "exact": 5
+    },
+    "T6": {
+      "mismatch": 238,
+      "rounded": 56
+    }
+  }
+}

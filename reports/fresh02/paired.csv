@@ -1,0 +1,3 @@
+comparison,n,both_wrong,both_right,rf_only,comparator_only,accuracy_difference,p,adjusted,reject
+RF vs AdaB,121,0,121,0,0,0.0,1.0,1.0,False
+RF vs NB,121,0,117,4,0,0.03305785123966942,0.125,0.25,False
