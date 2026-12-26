@@ -2,6 +2,10 @@
 
 This project tests whether published chronic kidney disease classifications can be recovered from the released methods and data. The Flask app is an educational demonstration. Use synthetic cases only.
 
+![Interface preview: ckd](docs/screenshots/ckd-preview.webp)
+
+*CKD prediction form from the educational Flask demo.*
+
 ![Model comparison from the reproduced study](reports/fresh02/figure2.png)
 
 This public snapshot includes the Python implementation, Flask interface, aggregate results and verification scripts. Private coursework, Git history, patient records, model files and upstream source archives are excluded. You can check the reported aggregates without installing dependencies. Training, the web demo and some tests require the separate inputs described below.
